@@ -1,0 +1,1857 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IELTS 7.5+ Grammar Study Plan — Cô Trang Anh (2022)</title>
+  <style>
+    :root {
+      --bg-page: linear-gradient(145deg, #fff5f8 0%, #fffaf7 45%, #f1fbf5 100%);
+      --bg-card: rgba(255, 255, 255, 0.94);
+      --bg-soft: #fdf4f7;
+      --bg-mint-soft: #f1fbf6;
+      --border-soft: #f2dce4;
+      --border-mint: #cdebd9;
+      --text-main: #43373e;
+      --text-muted: #7f6f78;
+
+      --pink-bg: #ffe0eb;
+      --pink-text: #b84268;
+      --pink-accent: #f48fb1;
+      --pink-deep: #df5b86;
+
+      --green-bg: #dcf7e8;
+      --green-text: #257a52;
+      --green-accent: #74d6a3;
+
+      --lavender-bg: #ede5ff;
+      --lavender-text: #684fb5;
+
+      --butter-bg: #fff3cf;
+      --butter-text: #9c6f19;
+
+      --orange-bg: #ffedd5;
+      --orange-text: #c2410c;
+      --orange-border: #fdba74;
+
+      --heat-0: #f9edf1;
+      --heat-1: #ffd4e2;
+      --heat-2: #ffa8c5;
+      --heat-3: #f376a0;
+      --heat-4: #d84779;
+
+      --shadow-soft: 0 10px 30px rgba(190, 128, 152, 0.14);
+      --shadow-card: 0 4px 16px rgba(173, 134, 152, 0.09);
+      --radius-lg: 22px;
+      --radius-md: 15px;
+    }
+
+    [data-theme="dark"] {
+      --bg-page: linear-gradient(145deg, #1b151d 0%, #1e1920 50%, #16211c 100%);
+      --bg-card: rgba(38, 31, 41, 0.95);
+      --bg-soft: #2c232e;
+      --bg-mint-soft: #1f2e27;
+      --border-soft: #463544;
+      --border-mint: #2f4d3e;
+      --text-main: #f4e9ef;
+      --text-muted: #baa8b3;
+
+      --pink-bg: #4a2635;
+      --pink-text: #ffb3cc;
+      --pink-accent: #f48fb1;
+      --pink-deep: #ff80ab;
+
+      --green-bg: #1f4232;
+      --green-text: #8ce9b8;
+      --green-accent: #66bb90;
+
+      --lavender-bg: #352b52;
+      --lavender-text: #cbb8ff;
+
+      --butter-bg: #45381b;
+      --butter-text: #ffe08a;
+
+      --orange-bg: #4a2c16;
+      --orange-text: #fdba74;
+      --orange-border: #c2410c;
+
+      --heat-0: #2f2531;
+      --heat-1: #5c2d40;
+      --heat-2: #8c3d5b;
+      --heat-3: #c4547d;
+      --heat-4: #f48fb1;
+
+      --shadow-soft: 0 12px 32px rgba(0, 0, 0, 0.45);
+      --shadow-card: 0 4px 18px rgba(0, 0, 0, 0.3);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Segoe UI", "Nunito", "Quicksand", system-ui, -apple-system, sans-serif;
+      background: var(--bg-page);
+      background-attachment: fixed;
+      color: var(--text-main);
+      line-height: 1.55;
+      min-height: 100vh;
+      padding: 24px 16px 70px;
+      position: relative;
+      overflow-x: hidden;
+      transition: background 0.3s ease, color 0.3s ease;
+    }
+
+    /* Floating Petals & Leaves */
+    .botanical-bg {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      overflow: hidden;
+      z-index: 0;
+    }
+
+    .petal {
+      position: absolute;
+      top: -40px;
+      opacity: 0.45;
+      animation: fall linear infinite;
+      user-select: none;
+    }
+
+    @keyframes fall {
+      0% { transform: translateY(-40px) rotate(0deg) translateX(0); opacity: 0; }
+      12% { opacity: 0.5; }
+      85% { opacity: 0.45; }
+      100% { transform: translateY(105vh) rotate(320deg) translateX(40px); opacity: 0; }
+    }
+
+    #confettiCanvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 999;
+    }
+
+    .container {
+      max-width: 1060px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* Hero */
+    .hero {
+      background: var(--bg-card);
+      border: 2px solid var(--border-soft);
+      border-radius: var(--radius-lg);
+      padding: 26px 28px;
+      box-shadow: var(--shadow-soft);
+      position: relative;
+      overflow: hidden;
+      margin-bottom: 18px;
+      backdrop-filter: blur(8px);
+    }
+
+    .hero-flora-tr {
+      position: absolute;
+      top: -8px;
+      right: -8px;
+      width: 145px;
+      height: 145px;
+      opacity: 0.85;
+      pointer-events: none;
+    }
+
+    .hero-flora-bl {
+      position: absolute;
+      bottom: -14px;
+      left: -12px;
+      width: 110px;
+      height: 110px;
+      opacity: 0.65;
+      pointer-events: none;
+    }
+
+    .hero-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+      margin-bottom: 18px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 700;
+    }
+
+    .pill-pink { background: var(--pink-bg); color: var(--pink-text); }
+    .pill-green { background: var(--green-bg); color: var(--green-text); }
+    .pill-lavender { background: var(--lavender-bg); color: var(--lavender-text); }
+    .pill-butter { background: var(--butter-bg); color: var(--butter-text); }
+    .pill-orange {
+      background: var(--orange-bg);
+      color: var(--orange-text);
+      border: 1px solid var(--orange-border);
+      animation: softPulse 2.4s infinite;
+    }
+
+    @keyframes softPulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.03); }
+    }
+
+    h1 {
+      font-size: 27px;
+      font-weight: 800;
+      letter-spacing: -0.3px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .subtitle {
+      color: var(--text-muted);
+      font-size: 14px;
+      margin-top: 4px;
+    }
+
+    .actions-top {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    button, .btn-label {
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      border: 1.5px solid var(--border-soft);
+      background: var(--bg-card);
+      color: var(--text-main);
+      padding: 8px 13px;
+      border-radius: 12px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    button:hover, .btn-label:hover {
+      transform: translateY(-1px);
+      background: var(--bg-soft);
+      border-color: var(--pink-accent);
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #f79ab8, #74d6a3);
+      color: #fff;
+      border-color: transparent;
+      text-shadow: 0 1px 2px rgba(0,0,0,0.12);
+    }
+
+    .btn-primary:hover {
+      filter: brightness(1.04);
+      border-color: transparent;
+    }
+
+    /* Stats Grid */
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 13px;
+      margin-bottom: 16px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .stat-card {
+      background: var(--bg-soft);
+      border: 1.5px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      padding: 14px 15px;
+    }
+
+    .stat-card.mint {
+      background: var(--bg-mint-soft);
+      border-color: var(--border-mint);
+    }
+
+    .stat-label {
+      font-size: 12px;
+      color: var(--text-muted);
+      font-weight: 700;
+      margin-bottom: 4px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .stat-value {
+      font-size: 22px;
+      font-weight: 800;
+    }
+
+    .stat-sub {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-top: 3px;
+    }
+
+    .date-input {
+      border: 1px solid var(--border-soft);
+      background: var(--bg-card);
+      border-radius: 8px;
+      padding: 2px 6px;
+      font-size: 12px;
+      font-family: inherit;
+      color: var(--text-main);
+      margin-top: 4px;
+    }
+
+    .streak-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+      margin-top: 5px;
+    }
+
+    .streak-badge {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: var(--green-bg);
+      color: var(--green-text);
+    }
+
+    .streak-badge.locked {
+      background: var(--bg-card);
+      color: var(--text-muted);
+      opacity: 0.65;
+      border: 1px dashed var(--border-soft);
+    }
+
+    /* Progress Bar */
+    .progress-caption {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 12.5px;
+      color: var(--text-muted);
+      font-weight: 600;
+      margin-bottom: 7px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .progress-wrap {
+      background: var(--bg-soft);
+      border: 1px solid var(--border-soft);
+      border-radius: 999px;
+      height: 15px;
+      overflow: hidden;
+      position: relative;
+      z-index: 2;
+    }
+
+    .progress-bar {
+      height: 100%;
+      width: 0%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #ff9ebb, #ffd1dc, #8ce9b8);
+      transition: width 0.45s ease;
+    }
+
+    /* Smart Pace + Quote Row */
+    .mid-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 1fr;
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+
+    .focus-banner, .quote-card {
+      background: var(--bg-card);
+      border: 2px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      padding: 15px 18px;
+      box-shadow: var(--shadow-card);
+    }
+
+    .focus-banner {
+      border-style: dashed;
+      border-color: var(--pink-accent);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .pace-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .focus-title {
+      font-size: 14.5px;
+      font-weight: 700;
+    }
+
+    .focus-sub {
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .quote-card {
+      background: linear-gradient(135deg, var(--bg-soft) 0%, var(--bg-mint-soft) 100%);
+      border-color: var(--border-mint);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .quote-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--green-text);
+    }
+
+    .quote-text {
+      font-size: 13.5px;
+      font-style: italic;
+      color: var(--text-main);
+    }
+
+    .quote-author {
+      font-size: 12px;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    /* Heatmap */
+    .heatmap-card {
+      background: var(--bg-card);
+      border: 2px solid var(--border-soft);
+      border-radius: var(--radius-lg);
+      padding: 18px 22px;
+      margin-bottom: 20px;
+      box-shadow: var(--shadow-card);
+    }
+
+    .heatmap-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .heatmap-title {
+      font-size: 14.5px;
+      font-weight: 700;
+    }
+
+    .heatmap-legend {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 11.5px;
+      color: var(--text-muted);
+    }
+
+    .legend-box {
+      width: 12px;
+      height: 12px;
+      border-radius: 3px;
+    }
+
+    .heatmap-scroll {
+      overflow-x: auto;
+      padding-bottom: 4px;
+    }
+
+    .heatmap-grid {
+      display: grid;
+      grid-template-rows: repeat(7, 13px);
+      grid-auto-flow: column;
+      gap: 4px;
+      width: max-content;
+    }
+
+    .heat-cell {
+      width: 13px;
+      height: 13px;
+      border-radius: 3.5px;
+      background: var(--heat-0);
+      transition: transform 0.12s ease;
+    }
+
+    .heat-cell:hover {
+      transform: scale(1.25);
+      outline: 2px solid var(--green-accent);
+    }
+
+    .heat-cell.today {
+      outline: 2px solid var(--green-text);
+    }
+
+    .heat-1 { background: var(--heat-1); }
+    .heat-2 { background: var(--heat-2); }
+    .heat-3 { background: var(--heat-3); }
+    .heat-4 { background: var(--heat-4); }
+
+    /* Filters */
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 16px;
+    }
+
+    .filter-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .tab-btn {
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+    }
+
+    .tab-btn.active {
+      background: linear-gradient(135deg, var(--pink-deep), var(--green-text));
+      color: #fff;
+      border-color: transparent;
+    }
+
+    .search-box {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .search-input, .status-select {
+      font-family: inherit;
+      font-size: 13px;
+      padding: 8px 12px;
+      border-radius: 12px;
+      border: 1.5px solid var(--border-soft);
+      background: var(--bg-card);
+      color: var(--text-main);
+      outline: none;
+    }
+
+    /* Week Cards */
+    .week-list {
+      display: flex;
+      flex-direction: column;
+      gap: 13px;
+    }
+
+    .week-card {
+      background: var(--bg-card);
+      border: 2px solid var(--border-soft);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-card);
+      overflow: hidden;
+      transition: border-color 0.2s ease;
+    }
+
+    .week-card.done {
+      border-color: var(--border-mint);
+    }
+
+    .week-card.in-progress {
+      border-color: var(--pink-accent);
+    }
+
+    .week-header {
+      padding: 15px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .week-header:hover {
+      background: var(--bg-soft);
+    }
+
+    .week-left {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex: 1;
+      min-width: 0;
+    }
+
+    .week-num {
+      width: 48px;
+      height: 48px;
+      border-radius: 15px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 14px;
+      flex-shrink: 0;
+    }
+
+    .week-num span {
+      font-size: 10px;
+      font-weight: 700;
+      opacity: 0.8;
+      text-transform: uppercase;
+    }
+
+    .phase-1 .week-num { background: var(--pink-bg); color: var(--pink-text); }
+    .phase-2 .week-num { background: var(--green-bg); color: var(--green-text); }
+    .phase-3 .week-num { background: var(--lavender-bg); color: var(--lavender-text); }
+    .phase-4 .week-num { background: var(--butter-bg); color: var(--butter-text); }
+
+    .week-title-wrap { min-width: 0; flex: 1; }
+
+    .week-title-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 3px;
+    }
+
+    .week-title {
+      font-size: 16px;
+      font-weight: 700;
+    }
+
+    .week-card.done .week-title {
+      color: var(--green-text);
+    }
+
+    .week-goal {
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .week-right {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .mini-dots { display: flex; gap: 4px; }
+
+    .dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--border-soft);
+    }
+
+    .dot.checked { background: var(--green-accent); }
+
+    .status-chip {
+      font-size: 12px;
+      font-weight: 700;
+      padding: 5px 11px;
+      border-radius: 999px;
+      border: none;
+    }
+
+    .status-todo { background: var(--bg-soft); color: var(--text-muted); }
+    .status-doing { background: var(--pink-bg); color: var(--pink-text); }
+    .status-done { background: var(--green-bg); color: var(--green-text); }
+
+    .chevron {
+      font-size: 13px;
+      color: var(--text-muted);
+      transition: transform 0.2s ease;
+    }
+
+    .week-card.open .chevron { transform: rotate(180deg); }
+
+    /* Week Body */
+    .week-body {
+      display: none;
+      padding: 0 20px 20px;
+      border-top: 1.5px dashed var(--border-soft);
+    }
+
+    .week-card.open .week-body { display: block; }
+
+    .sr-banner {
+      margin-top: 14px;
+      background: var(--orange-bg);
+      border: 1.5px solid var(--orange-border);
+      color: var(--orange-text);
+      border-radius: 12px;
+      padding: 10px 14px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .sr-btn {
+      background: #ea580c;
+      color: #fff;
+      border: none;
+      padding: 6px 12px;
+      border-radius: 9px;
+      font-size: 12.5px;
+    }
+
+    .sr-btn:hover { background: #c2410c; color: #fff; }
+
+    .checklist-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 1fr;
+      gap: 18px;
+      margin-top: 16px;
+    }
+
+    .checklist-items { display: flex; flex-direction: column; gap: 9px; }
+
+    .task-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 10px 12px;
+      background: var(--bg-soft);
+      border: 1.5px solid var(--border-soft);
+      border-radius: 12px;
+      cursor: pointer;
+    }
+
+    .task-item.checked {
+      background: var(--bg-mint-soft);
+      border-color: var(--border-mint);
+    }
+
+    .task-item input[type="checkbox"] {
+      appearance: none;
+      -webkit-appearance: none;
+      width: 20px;
+      height: 20px;
+      border-radius: 7px;
+      border: 2px solid var(--pink-accent);
+      background: var(--bg-card);
+      cursor: pointer;
+      flex-shrink: 0;
+      margin-top: 1px;
+      position: relative;
+    }
+
+    .task-item input[type="checkbox"]:checked {
+      background: var(--green-accent);
+      border-color: var(--green-accent);
+    }
+
+    .task-item input[type="checkbox"]:checked::after {
+      content: "✓";
+      color: #fff;
+      font-size: 13px;
+      font-weight: 800;
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+    }
+
+    .task-day {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--pink-text);
+      display: block;
+    }
+
+    .task-item.checked .task-day { color: var(--green-text); }
+    .task-text { font-size: 13.5px; }
+    .task-item.checked .task-text { text-decoration: line-through; opacity: 0.72; }
+
+    .notes-box {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      background: var(--bg-mint-soft);
+      border: 1.5px solid var(--border-mint);
+      border-radius: 14px;
+      padding: 14px;
+    }
+
+    .notes-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--green-text);
+    }
+
+    .score-input {
+      width: 88px;
+      padding: 5px 8px;
+      border-radius: 8px;
+      border: 1.5px solid var(--border-mint);
+      font-family: inherit;
+      font-size: 12.5px;
+      background: var(--bg-card);
+      color: var(--text-main);
+    }
+
+    textarea {
+      width: 100%;
+      min-height: 112px;
+      resize: vertical;
+      border: 1.5px solid var(--border-mint);
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-family: inherit;
+      font-size: 13px;
+      color: var(--text-main);
+      background: var(--bg-card);
+      outline: none;
+    }
+
+    .tip-box {
+      font-size: 12px;
+      color: var(--text-main);
+      background: var(--bg-card);
+      border: 1px solid var(--border-mint);
+      padding: 8px 10px;
+      border-radius: 10px;
+    }
+
+    /* Bonus */
+    .bonus-section {
+      margin-top: 24px;
+      background: var(--bg-card);
+      border: 2px solid var(--border-soft);
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      box-shadow: var(--shadow-card);
+    }
+
+    .bonus-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 14px;
+    }
+
+    .bonus-card {
+      background: var(--bg-soft);
+      border: 1.5px solid var(--border-soft);
+      border-radius: 14px;
+      padding: 12px 14px;
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      cursor: pointer;
+    }
+
+    .bonus-card.checked {
+      background: var(--bg-mint-soft);
+      border-color: var(--border-mint);
+    }
+
+    .bonus-card input {
+      margin-top: 4px;
+      accent-color: var(--green-text);
+      width: 16px;
+      height: 16px;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      background: #43373e;
+      color: #fff;
+      padding: 10px 16px;
+      border-radius: 12px;
+      font-size: 13px;
+      font-weight: 600;
+      box-shadow: 0 10px 24px rgba(0,0,0,0.2);
+      opacity: 0;
+      transform: translateY(10px);
+      transition: all 0.25s ease;
+      pointer-events: none;
+      z-index: 99;
+    }
+
+    .toast.show { opacity: 1; transform: translateY(0); }
+
+    @media (max-width: 860px) {
+      .stats-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .mid-grid, .checklist-grid, .bonus-grid { grid-template-columns: 1fr; }
+      .week-right .mini-dots { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="botanical-bg" id="botanicalBg"></div>
+  <canvas id="confettiCanvas"></canvas>
+
+  <div class="container">
+    <!-- Hero -->
+    <section class="hero">
+      <!-- Decorative SVG Flowers & Leaves -->
+      <svg class="hero-flora-tr" viewBox="0 0 160 160" fill="none" aria-hidden="true">
+        <path d="M150 10 C120 35, 105 60, 95 95" stroke="#8ad6ae" stroke-width="4" stroke-linecap="round"/>
+        <ellipse cx="115" cy="45" rx="18" ry="8" transform="rotate(-35 115 45)" fill="#b9ebd0"/>
+        <ellipse cx="98" cy="70" rx="16" ry="7" transform="rotate(20 98 70)" fill="#9ce0bc"/>
+        <g transform="translate(122, 26)">
+          <circle cx="0" cy="-12" r="10" fill="#ffc4d6"/>
+          <circle cx="11" cy="-3" r="10" fill="#ffb3cb"/>
+          <circle cx="7" cy="10" r="10" fill="#ffc4d6"/>
+          <circle cx="-7" cy="10" r="10" fill="#ffb3cb"/>
+          <circle cx="-11" cy="-3" r="10" fill="#ffc4d6"/>
+          <circle cx="0" cy="0" r="6" fill="#ffe599"/>
+        </g>
+        <g transform="translate(82, 54) scale(0.75)">
+          <circle cx="0" cy="-12" r="10" fill="#ffd9e6"/>
+          <circle cx="11" cy="-3" r="10" fill="#ffc4d6"/>
+          <circle cx="7" cy="10" r="10" fill="#ffd9e6"/>
+          <circle cx="-7" cy="10" r="10" fill="#ffc4d6"/>
+          <circle cx="-11" cy="-3" r="10" fill="#ffd9e6"/>
+          <circle cx="0" cy="0" r="6" fill="#ffe599"/>
+        </g>
+      </svg>
+
+      <svg class="hero-flora-bl" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+        <path d="M10 110 C30 85, 50 75, 75 65" stroke="#8ad6ae" stroke-width="3.5" stroke-linecap="round"/>
+        <ellipse cx="38" cy="82" rx="16" ry="7" transform="rotate(-40 38 82)" fill="#b9ebd0"/>
+        <ellipse cx="56" cy="90" rx="14" ry="6" transform="rotate(15 56 90)" fill="#9ce0bc"/>
+        <g transform="translate(76, 66) scale(0.7)">
+          <circle cx="0" cy="-12" r="10" fill="#ffc4d6"/>
+          <circle cx="11" cy="-3" r="10" fill="#ffb3cb"/>
+          <circle cx="7" cy="10" r="10" fill="#ffc4d6"/>
+          <circle cx="-7" cy="10" r="10" fill="#ffb3cb"/>
+          <circle cx="-11" cy="-3" r="10" fill="#ffc4d6"/>
+          <circle cx="0" cy="0" r="6" fill="#ffe599"/>
+        </g>
+      </svg>
+
+      <div class="hero-top">
+        <div>
+          <div class="badge-row">
+            <span class="pill pill-pink">🌸 IELTS 7.5+</span>
+            <span class="pill pill-green">🌿 Tổng ôn Ngữ pháp — Cô Trang Anh (2022)</span>
+            <span class="pill pill-butter">✨ 1 chuyên đề / tuần</span>
+          </div>
+          <h1>🌸 Grammar Garden Tracker</h1>
+          <p class="subtitle">Xây gốc vững chắc — Chữa lỗi Writing — Phản xạ Speaking & Reading mỗi ngày</p>
+        </div>
+
+        <div class="actions-top">
+          <button onclick="toggleDarkMode()" id="darkModeBtn">🌙 Chế độ tối</button>
+          <button onclick="toggleSound()" id="soundBtn">🔔 Âm thanh: Bật</button>
+          <button onclick="exportCSV()" title="Mở bằng Excel / Google Sheets">📊 Xuất Sheet</button>
+          <button onclick="exportJSON()" title="Sao lưu toàn bộ dữ liệu">💾 Sao lưu</button>
+          <label class="btn-label" title="Khôi phục từ file .json">
+            📂 Khôi phục
+            <input type="file" id="importFile" accept=".json" style="display:none" onchange="importJSON(event)" />
+          </label>
+          <button onclick="resetAll()">🔄 Reset</button>
+        </div>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-label"><span>🌸 Chuyên đề</span><span id="statWeeksPct">0%</span></div>
+          <div class="stat-value" id="statWeeks">0 / 27</div>
+          <div class="stat-sub" id="statTasks">0 / 135 bước đã tick</div>
+        </div>
+
+        <div class="stat-card mint">
+          <div class="stat-label"><span>🔥 Chuỗi ngày học</span></div>
+          <div class="stat-value" id="statStreak">0 ngày</div>
+          <div class="streak-badges" id="streakBadges"></div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-label"><span>🌿 Đang tập trung</span></div>
+          <div class="stat-value" id="statCurrentWeek">Tuần 1</div>
+          <div class="stat-sub" id="statCurrentTitle">Thì động từ</div>
+        </div>
+
+        <div class="stat-card mint">
+          <div class="stat-label"><span>⏳ Đếm ngược IELTS</span></div>
+          <div class="stat-value" id="statCountdown">600 ngày</div>
+          <div class="stat-sub">
+            Thi: <input type="date" id="examDateInput" class="date-input" onchange="updateExamDate(this.value)" />
+          </div>
+        </div>
+      </div>
+
+      <div class="progress-caption">
+        <span>Tiến độ tổng thể (135 bước học tập trong 27 tuần)</span>
+        <span id="progressPercentText">0%</span>
+      </div>
+      <div class="progress-wrap">
+        <div class="progress-bar" id="mainProgressBar"></div>
+      </div>
+    </section>
+
+    <!-- Smart Pace Alert + Inspirational Quote -->
+    <div class="mid-grid">
+      <div class="focus-banner">
+        <div class="pace-row">
+          <span class="pill pill-green" id="paceBadge">✨ Đang kiểm tra tiến độ...</span>
+          <span style="font-size:12px; color:var(--text-muted);">
+            Ngày bắt đầu: <input type="date" id="startDateInput" class="date-input" onchange="updateStartDate(this.value)" />
+          </span>
+        </div>
+        <div>
+          <div class="focus-title" id="focusTitle">🌷 Mục tiêu hiện tại: Tuần 1 — Thì động từ</div>
+          <div class="focus-sub" id="focusSub">Tick 1 bước mỗi ngày để giữ chuỗi lửa và thắp sáng ô hồng trên biểu đồ nhé!</div>
+        </div>
+        <div>
+          <button class="btn-primary" onclick="jumpToCurrentWeek()">Mở tuần hiện tại ↓</button>
+        </div>
+      </div>
+
+      <div class="quote-card">
+        <div class="quote-top">
+          <span>🌿 Góc truyền cảm hứng & Mẹo IELTS</span>
+          <button onclick="nextQuote()" style="padding:3px 9px; font-size:11.5px;">Đổi câu ✨</button>
+        </div>
+        <div class="quote-text" id="quoteText"></div>
+        <div class="quote-author" id="quoteAuthor"></div>
+      </div>
+    </div>
+
+    <!-- GitHub-style Heatmap -->
+    <section class="heatmap-card">
+      <div class="heatmap-header">
+        <div>
+          <div class="heatmap-title">🌸 Bản đồ chăm chỉ (52 tuần từ ngày bắt đầu)</div>
+          <div style="font-size:12px; color:var(--text-muted);" id="heatmapSummary">Mỗi ô là 1 ngày — tick nhiệm vụ hoặc ôn tập để tô hồng từng ô!</div>
+        </div>
+        <div class="heatmap-legend">
+          <span>Ít</span>
+          <span class="legend-box" style="background:var(--heat-0)"></span>
+          <span class="legend-box" style="background:var(--heat-1)"></span>
+          <span class="legend-box" style="background:var(--heat-2)"></span>
+          <span class="legend-box" style="background:var(--heat-3)"></span>
+          <span class="legend-box" style="background:var(--heat-4)"></span>
+          <span>Nhiều</span>
+        </div>
+      </div>
+      <div class="heatmap-scroll">
+        <div class="heatmap-grid" id="heatmapGrid"></div>
+      </div>
+    </section>
+
+    <!-- Filters -->
+    <div class="controls">
+      <div class="filter-tabs" id="phaseTabs">
+        <button class="tab-btn active" onclick="setPhaseFilter('all', this)">Tất cả (27)</button>
+        <button class="tab-btn" onclick="setPhaseFilter(1, this)">🌸 GĐ 1: Nền tảng (1–8)</button>
+        <button class="tab-btn" onclick="setPhaseFilter(2, this)">🌿 GĐ 2: Câu phức (9–17)</button>
+        <button class="tab-btn" onclick="setPhaseFilter(3, this)">💜 GĐ 3: Band 7.5+ (18–23)</button>
+        <button class="tab-btn" onclick="setPhaseFilter(4, this)">🍋 GĐ 4: Sửa lỗi & Paraphrase (24–27)</button>
+      </div>
+
+      <div class="search-box">
+        <select class="status-select" id="statusFilter" onchange="renderWeeks()">
+          <option value="all">Mọi trạng thái</option>
+          <option value="review">🔔 Cần ôn lại</option>
+          <option value="todo">Chưa học</option>
+          <option value="doing">Đang học</option>
+          <option value="done">Đã xong</option>
+        </select>
+        <input type="text" class="search-input" id="searchInput" placeholder="Tìm chuyên đề..." oninput="renderWeeks()" />
+      </div>
+    </div>
+
+    <!-- Week Cards -->
+    <div class="week-list" id="weekList"></div>
+
+    <!-- Optional 4 Chapters -->
+    <section class="bonus-section">
+      <div class="badge-row" style="margin-bottom:6px;">
+        <span class="pill pill-pink">🌺 4 chuyên đề phụ trong sách (Học linh hoạt / Giảm tải)</span>
+      </div>
+      <p class="subtitle">4 phần này ít xuất hiện trực tiếp trong IELTS Academic Writing/Reading (hoặc cần học theo cách khác với trắc nghiệm THPT), bạn có thể học nhẹ vào cuối tuần.</p>
+      <div class="bonus-grid" id="bonusList"></div>
+    </section>
+  </div>
+
+  <div class="toast" id="toast">Đã lưu tự động ✨</div>
+
+  <script>
+    const WEEKS_DATA = [
+      { week: 1, phase: 1, title: "Thì động từ (Tenses)", goal: "Nắm chắc 5 thì cốt lõi cho IELTS: Hiện tại đơn, Quá khứ đơn, Hiện tại hoàn thành, Hiện tại tiếp diễn, Tương lai đơn.", tip: "Task 1 & Task 2 chủ yếu dùng Hiện tại đơn & Quá khứ đơn; Speaking Part 2 cần kể chuyện mượt ở Quá khứ đơn." },
+      { week: 2, phase: 1, title: "Sự phối thì (Sequence of Tenses)", goal: "Không nhảy thì lung tung giữa các mệnh đề khi kể chuyện hoặc mô tả biểu đồ quá khứ – hiện tại.", tip: "Chú ý cặp 'When / While' và các mốc thời gian chuyển tiếp trong đoạn văn." },
+      { week: 3, phase: 1, title: "Sự hòa hợp chủ ngữ – động từ", goal: "Chữa triệt để lỗi chia sai động từ số ít/nhiều trong Writing.", tip: "Cẩn thận với chủ ngữ dài có cụm giới từ (e.g. 'The quality of these products IS...')." },
+      { week: 4, phase: 1, title: "Cấu tạo từ (Word Formation)", goal: "Nhận diện chuẩn vị trí Danh – Động – Tính – Trạng từ để hết lỗi sai từ loại khi viết.", tip: "Khi viết xong 1 câu, luôn kiểm tra: sau tính từ là danh từ, bổ nghĩa cho động từ là trạng từ." },
+      { week: 5, phase: 1, title: "Mạo từ (Articles: a / an / the)", goal: "Dùng đúng a/an/the và không mạo từ — lỗi khiến người Việt mất nhiều điểm GRA nhất.", tip: "Danh từ đếm được số ít KHÔNG BAO GIỜ đứng trơ trọi một mình (cần a/an/the/my/this...)." },
+      { week: 6, phase: 1, title: "Từ chỉ số lượng (Quantifiers)", goal: "Phân biệt the number of / a number of, much / many, few / a few, little / a little.", tip: "Cực kỳ hữu ích để mô tả số liệu và tránh khẳng định 100% trong Task 2." },
+      { week: 7, phase: 1, title: "Danh động từ (Gerund)", goal: "Dùng V-ing làm chủ ngữ hoặc sau giới từ để câu văn học thuật và tự nhiên hơn.", tip: "Thử mở đầu câu bằng V-ing: 'Investing in public transport helps reduce...'." },
+      { week: 8, phase: 1, title: "Động từ nguyên mẫu (Infinitive)", goal: "Phân biệt động từ đi với to-V và V-ing; nắm cấu trúc chỉ mục đích (in order to / to-V).", tip: "Lập 1 bảng nhỏ những từ hay dùng nhầm nghĩa khi đi với V-ing vs to-V (remember, stop, try)." },
+      { week: 9, phase: 2, title: "Giới từ (Prepositions)", goal: "Dùng chuẩn giới từ chỉ thời gian, địa điểm, xu hướng tăng/giảm (by, to, from...to) và cụm Adj/V + Prep.", tip: "Phân biệt 'increase TO 50%' (tăng lên mức) và 'increase BY 50%' (tăng thêm lượng) cho Task 1." },
+      { week: 10, phase: 2, title: "Liên từ (Conjunctions)", goal: "Nối ý mạch lạc; sửa lỗi viết câu thiếu liên từ (comma splice) hoặc câu cụt.", tip: "Phân biệt liên từ nối mệnh đề (Although, Because) và giới từ (Despite, Because of)." },
+      { week: 11, phase: 2, title: "Các loại mệnh đề (Noun / Adverb Clauses)", goal: "Xây dựng câu phức chuẩn chỉnh và biết cách tách ý khi đọc câu dài trong Reading.", tip: "Thực hành dùng Mệnh đề danh từ làm chủ ngữ: 'What governments should do is...'." },
+      { week: 12, phase: 2, title: "Mệnh đề quan hệ & Rút gọn mệnh đề", goal: "Chìa khóa đạt 7.0+ Grammatical Range: mệnh đề xác định/không xác định & rút gọn V-ing/V-ed.", tip: "Mệnh đề quan hệ bắt đầu bằng 'which' thay cho cả mệnh đề trước rất hay dùng trong Task 2." },
+      { week: 13, phase: 2, title: "Câu chủ động – Bị động (Passive Voice)", goal: "Xương sống của Task 1 dạng Process/Map và tạo giọng văn khách quan cho Task 2.", tip: "Tránh lạm dụng bị động cho nội động từ (như happen, occur, rise, fall — KHÔNG chia bị động)." },
+      { week: 14, phase: 2, title: "Động từ khuyết thiếu (Modal Verbs)", goal: "Dùng may, might, could, should để diễn đạt mức độ chắc chắn hợp lý (hedging) trong Writing.", tip: "Thay vì viết 'This will destroy...', viết 'This could potentially undermine...' sẽ học thuật hơn nhiều." },
+      { week: 15, phase: 2, title: "Các cấp so sánh (Comparisons)", goal: "Thành thạo so sánh hơn, nhất, gấp bội, tương phản để cân mọi biểu đồ Task 1.", tip: "Luyện cấu trúc 'twice as high as', 'considerably higher than', 'whereas / while'." },
+      { week: 16, phase: 2, title: "Câu điều kiện (Conditionals)", goal: "Lập luận giả định hệ quả/giải pháp (loại 1, 2, 3, hỗn hợp) cho Task 2 & Speaking Part 3.", tip: "Thử dùng 'If governments fail to..., ...' hoặc 'Without strict regulations, ...'." },
+      { week: 17, phase: 2, title: "Câu tường thuật (Reported Speech)", goal: "Hỗ trợ thuật lại câu chuyện trong Speaking Part 2 và nhận diện quan điểm trong Reading.", tip: "Chú ý lùi thì tự nhiên và các động từ tường thuật học thuật (claim, argue, suggest)." },
+      { week: 18, phase: 3, title: "Đảo ngữ (Inversion)", goal: "Dùng có chọn lọc 1–2 câu trong Writing Task 2 để tạo điểm nhấn band 7.5+.", tip: "Cấu trúc dễ áp dụng nhất: 'Not only does A benefit X, but it also...' hoặc 'Only when... can we...'." },
+      { week: 19, phase: 3, title: "Thức giả định (Subjunctive Mood)", goal: "Viết câu đề xuất giải pháp cực kỳ trang trọng trong đoạn kết hoặc thân bài Task 2.", tip: "Mẫu vàng: 'It is imperative / crucial that the government (should) invest in...'." },
+      { week: 20, phase: 3, title: "Trật tự tính từ & Cụm danh từ", goal: "Mở rộng cụm danh từ gọn, súc tích và đúng tự nhiên khi miêu tả trong Speaking/Writing.", tip: "Không nhồi quá 3 tính từ trước 1 danh từ để tránh câu bị nặng nề." },
+      { week: 21, phase: 3, title: "Cụm từ cố định (Collocations)", goal: "Tăng điểm đồng thời cả Ngữ pháp & Từ vựng (Lexical Resource) bằng kết hợp từ tự nhiên.", tip: "Học theo cụm Động từ + Danh từ (pose a threat, bridge the gap, allocate resources)." },
+      { week: 22, phase: 3, title: "Cụm động từ (Phrasal Verbs)", goal: "Ưu tiên nhóm phrasal verbs tự nhiên cho Speaking; tiết chế khi viết Academic Writing.", tip: "Speaking dùng 'cut down on, figure out, catch up with'; Writing ưu tiên động từ đơn trang trọng." },
+      { week: 23, phase: 3, title: "Cấu trúc tổng hợp", goal: "Hệ thống các cấu trúc nâng cao diễn đạt nguyên nhân, kết quả, nhượng bộ, tương phản.", tip: "Chọn ra 5–7 cấu trúc tâm đắc nhất để biến thành 'vũ khí tủ' của riêng bạn." },
+      { week: 24, phase: 4, title: "Sửa lỗi sai (Error Identification)", goal: "Luyện đôi mắt tự bắt lỗi sai ngữ pháp trước khi nộp bài Writing.", tip: "Tự tạo checklist 5 điểm soi bài: Thì – Số ít/nhiều – Mạo từ – Từ loại – Dấu câu." },
+      { week: 25, phase: 4, title: "Câu đồng nghĩa (Transformed Sentences)", goal: "Rèn kỹ năng Paraphrase — vũ khí sống còn cho Reading, Writing và Speaking.", tip: "Luyện đổi qua lại giữa chủ động/bị động, động từ ↔ danh từ, và mệnh đề ↔ cụm từ." },
+      { week: 26, phase: 4, title: "Kết hợp câu (Sentence Combination)", goal: "Ghép 2–3 câu đơn rời rạc thành câu phức mượt mà, logic.", tip: "Đọc lại 1 đoạn văn cũ của bạn và thử ghép lại để thấy sự khác biệt rõ rệt." },
+      { week: 27, phase: 4, title: "Tổng ôn & Kiểm tra nền tảng ngữ pháp", goal: "Tổng rà soát toàn bộ sổ tay lỗi sai trước khi chuyển sang giai đoạn luyện 4 kỹ năng IELTS.", tip: "Viết một bài ngắn ~200 từ về chủ đề bất kỳ và tự kiểm tra đạt tối thiểu 90% câu sạch lỗi." }
+    ];
+
+    const BONUS_DATA = [
+      { id: "b1", title: "Câu hỏi đuôi (Tag Questions)", desc: "Đọc lướt để hiểu ngữ điệu hỏi xác nhận trong giao tiếp / Listening." },
+      { id: "b2", title: "Tình huống giao tiếp", desc: "Tham khảo thêm các mẫu câu phản hồi lịch sự, tự nhiên cho Speaking." },
+      { id: "b3", title: "Thành ngữ (Idioms)", desc: "Không dùng trong Writing Task 1/2; chỉ chọn ~10 idiom tự nhiên cho Speaking." },
+      { id: "b4", title: "Phát âm – Trọng âm (Chuyển sang IPA)", desc: "Thay vì học mẹo trắc nghiệm THPT, luyện nghe – nhại chuẩn âm và trọng âm từ theo IPA." }
+    ];
+
+    const DAILY_STEPS = [
+      { day: "Ngày 1–2", text: "Đọc lý thuyết trong sách & ghi tóm tắt công thức + bẫy hay gặp" },
+      { day: "Ngày 3–4", text: "Làm 40–60 câu bài tập sách, chấm đáp án & ghi Sổ tay lỗi sai" },
+      { day: "Ngày 5", text: "Reading: Đọc 1 đoạn ngắn và gạch chân chỗ dùng cấu trúc tuần này" },
+      { day: "Ngày 6", text: "Speaking & Writing: Đặt 5–8 câu cá nhân, nói to & rà soát sửa lỗi" },
+      { day: "Ngày 7", text: "Ôn lại Sổ tay lỗi sai 15 phút & nói lại các câu mẫu không nhìn giấy" }
+    ];
+
+    const QUOTES = [
+      { text: "“Small daily improvements over time lead to stunning results.”", author: "Mẹo: Chỉ cần 20 phút mỗi ngày vẫn thắng xa việc học dồn 5 tiếng cuối tuần." },
+      { text: "“Accuracy first, complexity second.”", author: "IELTS 7.5+ Writing: 10 câu đơn/phức sạch lỗi luôn điểm cao hơn 5 câu đảo ngữ sai ngữ pháp." },
+      { text: "“Do not let perfectionism stop your progress today.”", author: "IELTS Speaking: Nói trôi chảy và tự nhiên quan trọng hơn việc dừng lại quá lâu để chỉnh thì." },
+      { text: "“Every mistake you write down is one mistake you won’t repeat on exam day.”", author: "Bí quyết: Sổ tay lỗi sai chính là tài liệu ôn thi giá trị nhất của riêng bạn." },
+      { text: "“The secret of getting ahead is getting started.” — Mark Twain", author: "Bạn có 600 ngày — đi chậm nhưng chắc từng tuần là lợi thế cực lớn!" },
+      { text: "“Read like a writer, write like a reader.”", author: "Mẹo Reading: Hãy để ý cách tác giả dùng liên từ & mệnh đề quan hệ để nối ý mượt mà." },
+      { text: "“Consistency beats intensity.”", author: "Giữ chuỗi lửa 7 ngày, rồi 30 ngày — thói quen sẽ tự động kéo bạn tới band 7.5+." }
+    ];
+
+    const SR_INTERVALS = [7, 21, 60];
+    const STORAGE_KEY = "ielts_grammar_plan_tranganh_2022_v1";
+
+    function getLocalDateStr(d = new Date()) {
+      const y = d.getFullYear();
+      const m = String(d.getMonth() + 1).padStart(2, "0");
+      const day = String(d.getDate()).padStart(2, "0");
+      return `${y}-${m}-${day}`;
+    }
+
+    function addDaysStr(dateStr, days) {
+      const [y, m, d] = dateStr.split("-").map(Number);
+      const dt = new Date(Date.UTC(y, m - 1, d));
+      dt.setUTCDate(dt.getUTCDate() + days);
+      return dt.toISOString().slice(0, 10);
+    }
+
+    function diffDaysStr(aStr, bStr) {
+      const [ay, am, ad] = aStr.split("-").map(Number);
+      const [by, bm, bd] = bStr.split("-").map(Number);
+      const a = Date.UTC(ay, am - 1, ad);
+      const b = Date.UTC(by, bm - 1, bd);
+      return Math.round((a - b) / (1000 * 60 * 60 * 24));
+    }
+
+    function getDefaultExamDate() {
+      return addDaysStr("2026-12-01", 600);
+    }
+
+    function createInitialState() {
+      const weeks = {};
+      WEEKS_DATA.forEach(w => {
+        weeks[w.week] = {
+          status: w.week === 1 ? "doing" : "todo",
+          tasks: [false, false, false, false, false],
+          notes: "",
+          score: "",
+          completedAt: null,
+          reviewsDone: []
+        };
+      });
+      const bonus = {};
+      BONUS_DATA.forEach(b => { bonus[b.id] = false; });
+      return {
+        startDate: "2026-12-01",
+        examDate: getDefaultExamDate(),
+        darkMode: false,
+        soundEnabled: true,
+        openWeek: 1,
+        activityLog: {},
+        weeks,
+        bonus
+      };
+    }
+
+    let state = loadState();
+    let currentPhaseFilter = "all";
+    let quoteIdx = Math.floor(Math.random() * QUOTES.length);
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return createInitialState();
+        const parsed = JSON.parse(raw);
+        const def = createInitialState();
+        const mergedWeeks = { ...def.weeks };
+        Object.keys(def.weeks).forEach(k => {
+          mergedWeeks[k] = { ...def.weeks[k], ...(parsed.weeks?.[k] || {}) };
+          if (!Array.isArray(mergedWeeks[k].reviewsDone)) mergedWeeks[k].reviewsDone = [];
+        });
+        return {
+          ...def,
+          ...parsed,
+          activityLog: parsed.activityLog || {},
+          weeks: mergedWeeks,
+          bonus: { ...def.bonus, ...(parsed.bonus || {}) }
+        };
+      } catch (e) {
+        return createInitialState();
+      }
+    }
+
+    function saveState(showNotify = true) {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      updateStats();
+      renderHeatmap();
+      if (showNotify) showToast("Đã lưu tự động ✨");
+    }
+
+    function logActivity(amount = 1) {
+      const today = getLocalDateStr();
+      state.activityLog[today] = (state.activityLog[today] || 0) + amount;
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.add("show");
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => el.classList.remove("show"), 2100);
+    }
+
+    /* Dark Mode & Sound */
+    function applyTheme() {
+      document.documentElement.setAttribute("data-theme", state.darkMode ? "dark" : "light");
+      document.getElementById("darkModeBtn").textContent = state.darkMode ? "☀️ Chế độ sáng" : "🌙 Chế độ tối";
+      document.getElementById("soundBtn").textContent = state.soundEnabled ? "🔔 Âm thanh: Bật" : "🔕 Âm thanh: Tắt";
+    }
+
+    function toggleDarkMode() {
+      state.darkMode = !state.darkMode;
+      applyTheme();
+      saveState(false);
+    }
+
+    function toggleSound() {
+      state.soundEnabled = !state.soundEnabled;
+      applyTheme();
+      saveState(false);
+      if (state.soundEnabled) playChime(false);
+    }
+
+    function playChime(isBig = false) {
+      if (!state.soundEnabled) return;
+      try {
+        const Ctx = window.AudioContext || window.webkitAudioContext;
+        if (!Ctx) return;
+        const ctx = new Ctx();
+        const notes = isBig ? [523.25, 659.25, 783.99, 1046.5, 1318.5] : [587.33, 739.99, 880];
+        notes.forEach((freq, i) => {
+          const osc = ctx.createOscillator();
+          const gain = ctx.createGain();
+          osc.type = "sine";
+          osc.frequency.value = freq;
+          const start = ctx.currentTime + i * 0.09;
+          gain.gain.setValueAtTime(0.001, start);
+          gain.gain.exponentialRampToValueAtTime(0.14, start + 0.02);
+          gain.gain.exponentialRampToValueAtTime(0.001, start + 0.36);
+          osc.connect(gain);
+          gain.connect(ctx.destination);
+          osc.start(start);
+          osc.stop(start + 0.38);
+        });
+      } catch (e) {}
+    }
+
+    /* Confetti */
+    function launchConfetti(count = 75) {
+      const canvas = document.getElementById("confettiCanvas");
+      const ctx = canvas.getContext("2d");
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+      const colors = ["#ff9ebb", "#ffc4d6", "#8ce9b8", "#b9ebd0", "#ffe599", "#c4b5fd"];
+      const pieces = Array.from({ length: count }, () => ({
+        x: Math.random() * canvas.width,
+        y: -20 - Math.random() * 120,
+        w: 7 + Math.random() * 6,
+        h: 5 + Math.random() * 6,
+        vx: -2.2 + Math.random() * 4.4,
+        vy: 3 + Math.random() * 4,
+        rot: Math.random() * 360,
+        vrot: -6 + Math.random() * 12,
+        color: colors[Math.floor(Math.random() * colors.length)]
+      }));
+
+      let frames = 0;
+      function draw() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        pieces.forEach(p => {
+          p.x += p.vx;
+          p.y += p.vy;
+          p.vy += 0.05;
+          p.rot += p.vrot;
+          ctx.save();
+          ctx.translate(p.x, p.y);
+          ctx.rotate((p.rot * Math.PI) / 180);
+          ctx.fillStyle = p.color;
+          ctx.fillRect(-p.w / 2, -p.h / 2, p.w, p.h);
+          ctx.restore();
+        });
+        frames++;
+        if (frames < 150) requestAnimationFrame(draw);
+        else ctx.clearRect(0, 0, canvas.width, canvas.height);
+      }
+      draw();
+    }
+
+    /* Streak */
+    function getStreakCount() {
+      const today = getLocalDateStr();
+      let cursor = (state.activityLog[today] || 0) > 0 ? today : addDaysStr(today, -1);
+      let streak = 0;
+      while ((state.activityLog[cursor] || 0) > 0) {
+        streak++;
+        cursor = addDaysStr(cursor, -1);
+      }
+      return streak;
+    }
+
+    /* Spaced Repetition */
+    function getPendingReviewInterval(weekNum) {
+      const ws = state.weeks[weekNum];
+      if (ws.status !== "done" || !ws.completedAt) return null;
+      const daysSince = diffDaysStr(getLocalDateStr(), ws.completedAt);
+      for (const iv of SR_INTERVALS) {
+        if (daysSince >= iv && !ws.reviewsDone.includes(iv)) return iv;
+      }
+      return null;
+    }
+
+    function markReviewed(event, weekNum, iv) {
+      event.stopPropagation();
+      const ws = state.weeks[weekNum];
+      if (!ws.reviewsDone.includes(iv)) ws.reviewsDone.push(iv);
+      logActivity(1);
+      playChime(false);
+      saveState(false);
+      showToast(`Tuyệt vời! Đã ôn lại Tuần ${weekNum} (mốc ${iv} ngày) 🌿`);
+      renderWeeks();
+    }
+
+    /* Dates & Stats */
+    function updateExamDate(val) {
+      if (!val) return;
+      state.examDate = val;
+      saveState();
+    }
+
+    function updateStartDate(val) {
+      if (!val) return;
+      state.startDate = val;
+      saveState();
+    }
+
+    function getCurrentFocusWeek() {
+      const doing = WEEKS_DATA.find(w => state.weeks[w.week]?.status === "doing");
+      if (doing) return doing;
+      const todo = WEEKS_DATA.find(w => state.weeks[w.week]?.status === "todo");
+      return todo || WEEKS_DATA[WEEKS_DATA.length - 1];
+    }
+
+    function updateStats() {
+      let doneWeeks = 0;
+      let doneTasks = 0;
+      const totalTasks = WEEKS_DATA.length * DAILY_STEPS.length;
+
+      WEEKS_DATA.forEach(w => {
+        const ws = state.weeks[w.week];
+        if (ws.status === "done") doneWeeks++;
+        ws.tasks.forEach(t => { if (t) doneTasks++; });
+      });
+
+      const pct = Math.round((doneTasks / totalTasks) * 100);
+      const weeksPct = Math.round((doneWeeks / WEEKS_DATA.length) * 100);
+
+      document.getElementById("statWeeks").textContent = `${doneWeeks} / ${WEEKS_DATA.length}`;
+      document.getElementById("statWeeksPct").textContent = `${weeksPct}%`;
+      document.getElementById("statTasks").textContent = `${doneTasks} / ${totalTasks} bước đã tick`;
+      document.getElementById("progressPercentText").textContent = `${pct}%`;
+      document.getElementById("mainProgressBar").style.width = `${pct}%`;
+
+      // Streak
+      const streak = getStreakCount();
+      document.getElementById("statStreak").textContent = `${streak} ngày`;
+      document.getElementById("streakBadges").innerHTML = `
+        <span class="streak-badge ${streak >= 7 ? "" : "locked"}">🌱 7 ngày</span>
+        <span class="streak-badge ${streak >= 30 ? "" : "locked"}">🌸 30 ngày</span>
+      `;
+
+      // Focus week
+      const focus = getCurrentFocusWeek();
+      document.getElementById("statCurrentWeek").textContent = `Tuần ${focus.week}`;
+      document.getElementById("statCurrentTitle").textContent = focus.title;
+      document.getElementById("focusTitle").textContent = `🌷 Mục tiêu hiện tại: Tuần ${focus.week} — ${focus.title}`;
+      document.getElementById("focusSub").textContent = focus.goal;
+
+      // Countdown & Smart Pace
+      const today = getLocalDateStr();
+      document.getElementById("examDateInput").value = state.examDate;
+      document.getElementById("startDateInput").value = state.startDate;
+      const daysLeft = diffDaysStr(state.examDate, today);
+      document.getElementById("statCountdown").textContent =
+        daysLeft >= 0 ? `${daysLeft} ngày` : `Đã qua ${Math.abs(daysLeft)} ngày`;
+
+      const daysElapsed = Math.max(0, diffDaysStr(today, state.startDate));
+      const expectedTasks = Math.min(totalTasks, (daysElapsed / 7) * 5);
+      const diffScheduleDays = Math.round(((doneTasks - expectedTasks) / 5) * 7);
+      const paceBadge = document.getElementById("paceBadge");
+
+      if (doneWeeks === WEEKS_DATA.length) {
+        paceBadge.className = "pill pill-green";
+        paceBadge.textContent = "👑 Đã hoàn thành toàn bộ lộ trình 27 tuần!";
+      } else if (diffScheduleDays >= 3) {
+        paceBadge.className = "pill pill-green";
+        paceBadge.textContent = `🚀 Vượt kế hoạch +${diffScheduleDays} ngày (Rất tốt!)`;
+      } else if (diffScheduleDays <= -4) {
+        paceBadge.className = "pill pill-orange";
+        paceBadge.textContent = `⏰ Đang trễ ${Math.abs(diffScheduleDays)} ngày — Tăng tốc nhẹ nhé!`;
+      } else {
+        paceBadge.className = "pill pill-pink";
+        paceBadge.textContent = `✨ Đúng tiến độ (${daysLeft >= 0 ? daysLeft : 0} ngày tới kỳ thi)`;
+      }
+    }
+
+    /* Heatmap */
+    function renderHeatmap() {
+      const grid = document.getElementById("heatmapGrid");
+      const today = getLocalDateStr();
+      const totalCells = 52 * 7;
+      let activeDays = 0;
+      let html = "";
+
+      for (let i = 0; i < totalCells; i++) {
+        const dStr = addDaysStr(state.startDate, i);
+        const count = state.activityLog[dStr] || 0;
+        if (count > 0) activeDays++;
+        const level = count === 0 ? "" : count === 1 ? "heat-1" : count <= 3 ? "heat-2" : count <= 5 ? "heat-3" : "heat-4";
+        const isToday = dStr === today ? "today" : "";
+        html += `<div class="heat-cell ${level} ${isToday}" title="${dStr}: ${count} hoạt động"></div>`;
+      }
+      grid.innerHTML = html;
+      document.getElementById("heatmapSummary").textContent =
+        `Bạn đã học tích cực ${activeDays} ngày kể từ ${state.startDate} 🌸`;
+    }
+
+    /* Quotes */
+    function renderQuote() {
+      const q = QUOTES[quoteIdx % QUOTES.length];
+      document.getElementById("quoteText").textContent = q.text;
+      document.getElementById("quoteAuthor").textContent = q.author;
+    }
+
+    function nextQuote() {
+      quoteIdx = (quoteIdx + 1) % QUOTES.length;
+      renderQuote();
+    }
+
+    /* Weeks & Actions */
+    function setPhaseFilter(phase, btn) {
+      currentPhaseFilter = phase;
+      document.querySelectorAll("#phaseTabs .tab-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      renderWeeks();
+    }
+
+    function toggleWeekOpen(weekNum) {
+      state.openWeek = state.openWeek === weekNum ? null : weekNum;
+      saveState(false);
+      renderWeeks();
+    }
+
+    function isPhaseCompleted(phaseNum) {
+      const phaseWeeks = WEEKS_DATA.filter(w => w.phase === phaseNum);
+      return phaseWeeks.every(w => state.weeks[w.week].status === "done");
+    }
+
+    function celebrateWeekOrPhase(weekNum) {
+      const wObj = WEEKS_DATA.find(w => w.week === weekNum);
+      if (wObj && isPhaseCompleted(wObj.phase)) {
+        launchConfetti(120);
+        playChime(true);
+        showToast(`🎊 Xuất sắc! Bạn đã hoàn thành trọn vẹn Giai đoạn ${wObj.phase}!`);
+      } else {
+        launchConfetti(65);
+        playChime(false);
+        showToast(`🎉 Chúc mừng! Bạn đã hoàn thành Tuần ${weekNum}!`);
+      }
+    }
+
+    function cycleStatus(event, weekNum) {
+      event.stopPropagation();
+      const order = ["todo", "doing", "done"];
+      const ws = state.weeks[weekNum];
+      const next = order[(order.indexOf(ws.status) + 1) % order.length];
+      ws.status = next;
+      if (next === "done") {
+        ws.completedAt = ws.completedAt || getLocalDateStr();
+        logActivity(1);
+        celebrateWeekOrPhase(weekNum);
+        saveState(false);
+      } else {
+        ws.completedAt = null;
+        saveState();
+      }
+      renderWeeks();
+    }
+
+    function toggleTask(weekNum, idx) {
+      const ws = state.weeks[weekNum];
+      ws.tasks[idx] = !ws.tasks[idx];
+      if (ws.tasks[idx]) logActivity(1);
+
+      const count = ws.tasks.filter(Boolean).length;
+      if (count === DAILY_STEPS.length) {
+        ws.status = "done";
+        ws.completedAt = ws.completedAt || getLocalDateStr();
+        celebrateWeekOrPhase(weekNum);
+        saveState(false);
+      } else {
+        if (count > 0 && ws.status === "todo") ws.status = "doing";
+        if (count < DAILY_STEPS.length && ws.status === "done") {
+          ws.status = "doing";
+          ws.completedAt = null;
+        }
+        saveState();
+      }
+      renderWeeks();
+    }
+
+    function updateNotes(weekNum, val) {
+      state.weeks[weekNum].notes = val;
+      clearTimeout(window._noteSaveTimer);
+      window._noteSaveTimer = setTimeout(() => saveState(true), 450);
+    }
+
+    function updateScore(weekNum, val) {
+      state.weeks[weekNum].score = val;
+      clearTimeout(window._scoreSaveTimer);
+      window._scoreSaveTimer = setTimeout(() => saveState(true), 450);
+    }
+
+    function toggleBonus(id) {
+      state.bonus[id] = !state.bonus[id];
+      if (state.bonus[id]) logActivity(1);
+      saveState();
+      renderBonus();
+    }
+
+    function jumpToCurrentWeek() {
+      const focus = getCurrentFocusWeek();
+      currentPhaseFilter = "all";
+      document.getElementById("statusFilter").value = "all";
+      document.getElementById("searchInput").value = "";
+      document.querySelectorAll("#phaseTabs .tab-btn").forEach((b, i) => b.classList.toggle("active", i === 0));
+      state.openWeek = focus.week;
+      saveState(false);
+      renderWeeks();
+      const card = document.getElementById(`week-card-${focus.week}`);
+      if (card) card.scrollIntoView({ behavior: "smooth", block: "center" });
+    }
+
+    function statusLabel(st) {
+      if (st === "done") return "✓ Đã xong";
+      if (st === "doing") return "🌸 Đang học";
+      return "○ Chưa học";
+    }
+
+    function statusClass(st) {
+      if (st === "done") return "status-done";
+      if (st === "doing") return "status-doing";
+      return "status-todo";
+    }
+
+    function phasePill(phase) {
+      if (phase === 1) return `<span class="pill pill-pink">GĐ 1 · Nền tảng</span>`;
+      if (phase === 2) return `<span class="pill pill-green">GĐ 2 · Câu phức</span>`;
+      if (phase === 3) return `<span class="pill pill-lavender">GĐ 3 · Band 7.5+</span>`;
+      return `<span class="pill pill-butter">GĐ 4 · Sửa lỗi & Paraphrase</span>`;
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function renderWeeks() {
+      const list = document.getElementById("weekList");
+      const statusFilter = document.getElementById("statusFilter").value;
+      const query = document.getElementById("searchInput").value.trim().toLowerCase();
+
+      const filtered = WEEKS_DATA.filter(w => {
+        const ws = state.weeks[w.week];
+        const pendingIv = getPendingReviewInterval(w.week);
+        if (currentPhaseFilter !== "all" && w.phase !== currentPhaseFilter) return false;
+        if (statusFilter === "review" && !pendingIv) return false;
+        if (statusFilter !== "all" && statusFilter !== "review" && ws.status !== statusFilter) return false;
+        if (query && !w.title.toLowerCase().includes(query) && !w.goal.toLowerCase().includes(query) && !(`tuần ${w.week}`).includes(query)) return false;
+        return true;
+      });
+
+      if (!filtered.length) {
+        list.innerHTML = `<div class="week-card" style="padding:28px; text-align:center; color:var(--text-muted);">Không có chuyên đề phù hợp với bộ lọc hiện tại 🌸</div>`;
+        return;
+      }
+
+      list.innerHTML = filtered.map(w => {
+        const ws = state.weeks[w.week];
+        const isOpen = state.openWeek === w.week;
+        const pendingIv = getPendingReviewInterval(w.week);
+        const cardStateClass = ws.status === "done" ? "done" : ws.status === "doing" ? "in-progress" : "";
+        const dotsHtml = ws.tasks.map(t => `<span class="dot ${t ? "checked" : ""}"></span>`).join("");
+
+        const srBannerHtml = pendingIv ? `
+          <div class="sr-banner">
+            <span>🔔 Nhắc ôn tập ngắt quãng: Đã qua ${pendingIv} ngày kể từ lúc hoàn thành — hãy dành 10 phút xem lại Sổ tay lỗi nhé!</span>
+            <button class="sr-btn" onclick="markReviewed(event, ${w.week}, ${pendingIv})">✓ Đã ôn xong mốc ${pendingIv} ngày</button>
+          </div>
+        ` : "";
+
+        const tasksHtml = DAILY_STEPS.map((step, idx) => {
+          const checked = ws.tasks[idx];
+          return `
+            <label class="task-item ${checked ? "checked" : ""}">
+              <input type="checkbox" ${checked ? "checked" : ""} onchange="toggleTask(${w.week}, ${idx})" />
+              <div>
+                <span class="task-day">${step.day}</span>
+                <span class="task-text">${step.text}</span>
+              </div>
+            </label>
+          `;
+        }).join("");
+
+        return `
+          <article id="week-card-${w.week}" class="week-card phase-${w.phase} ${cardStateClass} ${isOpen ? "open" : ""}">
+            <div class="week-header" onclick="toggleWeekOpen(${w.week})">
+              <div class="week-left">
+                <div class="week-num"><span>Tuần</span>${w.week}</div>
+                <div class="week-title-wrap">
+                  <div class="week-title-row">
+                    <span class="week-title">${escapeHtml(w.title)}</span>
+                    ${phasePill(w.phase)}
+                    ${pendingIv ? `<span class="pill pill-orange">🔔 Cần ôn lại (${pendingIv}n)</span>` : ""}
+                  </div>
+                  <div class="week-goal">${escapeHtml(w.goal)}</div>
+                </div>
+              </div>
+              <div class="week-right">
+                <div class="mini-dots" title="Tiến độ 5 bước trong tuần">${dotsHtml}</div>
+                <button class="status-chip ${statusClass(ws.status)}" onclick="cycleStatus(event, ${w.week})">${statusLabel(ws.status)}</button>
+                <span class="chevron">▼</span>
+              </div>
+            </div>
+
+            <div class="week-body">
+              ${srBannerHtml}
+              <div class="checklist-grid">
+                <div class="checklist-items">${tasksHtml}</div>
+                <div class="notes-box">
+                  <div class="notes-header">
+                    <span>📝 Sổ tay lỗi sai & Câu mẫu</span>
+                    <div style="display:flex; align-items:center; gap:6px; font-size:12px;">
+                      <span>Bài tập:</span>
+                      <input class="score-input" type="text" placeholder="VD: 45/50" value="${escapeHtml(ws.score || "")}" oninput="updateScore(${w.week}, this.value)" />
+                    </div>
+                  </div>
+                  <textarea placeholder="Ghi lại lỗi sai hay mắc, từ khóa bẫy, hoặc 3 câu bạn tự viết tuần này..." oninput="updateNotes(${w.week}, this.value)">${escapeHtml(ws.notes || "")}</textarea>
+                  <div class="tip-box">🌿 <strong>Mẹo IELTS 7.5+:</strong> ${escapeHtml(w.tip)}</div>
+                </div>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    function renderBonus() {
+      const container = document.getElementById("bonusList");
+      container.innerHTML = BONUS_DATA.map(b => {
+        const checked = !!state.bonus[b.id];
+        return `
+          <label class="bonus-card ${checked ? "checked" : ""}">
+            <input type="checkbox" ${checked ? "checked" : ""} onchange="toggleBonus('${b.id}')" />
+            <div>
+              <div style="font-weight:700; font-size:14px;">${escapeHtml(b.title)}</div>
+              <div style="font-size:12.5px; color:var(--text-muted); margin-top:2px;">${escapeHtml(b.desc)}</div>
+            </div>
+          </label>
+        `;
+      }).join("");
+    }
+
+    function exportJSON() {
+      const blob = new Blob([JSON.stringify(state, null, 2)], { type: "application/json" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = `ielts-grammar-backup-${getLocalDateStr()}.json`;
+      a.click();
+      URL.revokeObjectURL(a.href);
+      showToast("Đã tải file sao lưu .json 💾");
+    }
+
+    function importJSON(event) {
+      const file = event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = e => {
+        try {
+          const parsed = JSON.parse(e.target.result);
+          const def = createInitialState();
+          state = {
+            ...def,
+            ...parsed,
+            activityLog: parsed.activityLog || {},
+            weeks: { ...def.weeks, ...(parsed.weeks || {}) },
+            bonus: { ...def.bonus, ...(parsed.bonus || {}) }
+          };
+          applyTheme();
+          saveState(false);
+          renderWeeks();
+          renderBonus();
+          showToast("Đã khôi phục dữ liệu thành công 🌸");
+        } catch (err) {
+          alert("File sao lưu không hợp lệ.");
+        }
+      };
+      reader.readAsText(file);
+      event.target.value = "";
+    }
+
+    function exportCSV() {
+      const headers = ["Tuần", "Giai đoạn", "Chuyên đề", "Trạng thái", "Ngày 1-2", "Ngày 3-4", "Ngày 5", "Ngày 6", "Ngày 7", "Kết quả", "Ghi chú lỗi sai"];
+      const rows = WEEKS_DATA.map(w => {
+        const ws = state.weeks[w.week];
+        const st = ws.status === "done" ? "Đã xong" : ws.status === "doing" ? "Đang học" : "Chưa học";
+        const cols = [
+          `Tuần ${w.week}`,
+          `Giai đoạn ${w.phase}`,
+          w.title,
+          st,
+          ...ws.tasks.map(t => (t ? "x" : "")),
+          ws.score || "",
+          ws.notes || ""
+        ];
+        return cols.map(c => `"${String(c).replace(/"/g, '""')}"`).join(",");
+      });
+      const csv = "\uFEFF" + [headers.join(","), ...rows].join("\n");
+      const blob = new Blob([csv], { type: "text/csv;charset=utf-8;" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = "ielts-grammar-study-plan.csv";
+      a.click();
+      URL.revokeObjectURL(a.href);
+      showToast("Đã xuất bảng tính .csv 📊");
+    }
+
+    function resetAll() {
+      if (!confirm("Bạn có chắc muốn đặt lại toàn bộ tiến độ, chuỗi ngày và ghi chú về ban đầu không?")) return;
+      state = createInitialState();
+      applyTheme();
+      saveState(false);
+      renderWeeks();
+      renderBonus();
+      showToast("Đã đặt lại lộ trình 🔄");
+    }
+
+    function spawnFloatingFlora() {
+      const container = document.getElementById("botanicalBg");
+      const items = ["🌸", "🌿", "🌷", "🍃", "🌼"];
+      let html = "";
+      for (let i = 0; i < 14; i++) {
+        const icon = items[i % items.length];
+        const left = (i * 7.3) % 98;
+        const duration = 14 + (i % 6) * 3;
+        const delay = -(i * 2.1);
+        const size = 14 + (i % 3) * 4;
+        html += `<span class="petal" style="left:${left}%; animation-duration:${duration}s; animation-delay:${delay}s; font-size:${size}px;">${icon}</span>`;
+      }
+      container.innerHTML = html;
+    }
+
+    // Init
+    spawnFloatingFlora();
+    applyTheme();
+    renderQuote();
+    updateStats();
+    renderHeatmap();
+    renderWeeks();
+    renderBonus();
+  </script>
+</body>
+</html>
